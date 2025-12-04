@@ -5,6 +5,56 @@ __metadata:
   version: 6
   cacheKey: 8
 
+"@ajna-wallet/eth-trezor-keyring@workspace:.":
+  version: 0.0.0-use.local
+  resolution: "@ajna-wallet/eth-trezor-keyring@workspace:."
+  dependencies:
+    "@ethereumjs/common": ^3.0.2
+    "@ethereumjs/tx": ^4.0.0
+    "@ethereumjs/util": ^8.0.0
+    "@lavamoat/allow-scripts": ^2.3.0
+    "@metamask/auto-changelog": ^3.0.0
+    "@metamask/eslint-config": ^8.0.0
+    "@metamask/eslint-config-mocha": ^15.0.0
+    "@metamask/eslint-config-nodejs": ^8.0.0
+    "@metamask/eslint-config-typescript": ^8.0.0
+    "@metamask/eth-sig-util": ^5.0.2
+    "@metamask/utils": ^4.0.0
+    "@trezor/connect": ^9.0.7
+    "@trezor/connect-plugin-ethereum": ^9.0.1
+    "@trezor/connect-web": ^9.0.7
+    "@types/chai": ^4.3.4
+    "@types/chai-spies": ^1.0.3
+    "@types/ethereumjs-tx": ^1.0.1
+    "@types/hdkey": ^2.0.1
+    "@types/mocha": ^5.0.0
+    "@types/node": ^14.0.0
+    "@types/sinon": ^9.0.10
+    "@types/w3c-web-usb": ^1.0.6
+    "@typescript-eslint/eslint-plugin": ^5.43.0
+    "@typescript-eslint/parser": ^5.43.0
+    chai: ^4.1.2
+    chai-spies: ^1.0.0
+    depcheck: ^1.4.3
+    eslint: ^7.26.0
+    eslint-config-prettier: ^8.3.0
+    eslint-plugin-import: ^2.22.1
+    eslint-plugin-mocha: ^8.1.0
+    eslint-plugin-node: ^11.1.0
+    eslint-plugin-prettier: ^3.4.0
+    ethereumjs-tx: ^1.3.4
+    hdkey: 0.8.0
+    mocha: ^5.0.4
+    prettier: ^2.3.0
+    prettier-plugin-packagejson: ^2.2.12
+    rimraf: ^4.1.2
+    sinon: ^9.2.3
+    ts-node: ^10.7.0
+    typedoc: ^0.23.15
+    typescript: ~4.8.4
+  languageName: unknown
+  linkType: soft
+
 "@babel/code-frame@npm:7.12.11":
   version: 7.12.11
   resolution: "@babel/code-frame@npm:7.12.11"
@@ -153,56 +203,6 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@block-wallet/eth-trezor-keyring@workspace:.":
-  version: 0.0.0-use.local
-  resolution: "@block-wallet/eth-trezor-keyring@workspace:."
-  dependencies:
-    "@ethereumjs/common": ^3.0.2
-    "@ethereumjs/tx": ^4.0.0
-    "@ethereumjs/util": ^8.0.0
-    "@lavamoat/allow-scripts": ^2.3.0
-    "@metamask/auto-changelog": ^3.0.0
-    "@metamask/eslint-config": ^8.0.0
-    "@metamask/eslint-config-mocha": ^8.0.0
-    "@metamask/eslint-config-nodejs": ^8.0.0
-    "@metamask/eslint-config-typescript": ^8.0.0
-    "@metamask/eth-sig-util": ^5.0.2
-    "@metamask/utils": ^4.0.0
-    "@trezor/connect": ^9.0.7
-    "@trezor/connect-plugin-ethereum": ^9.0.1
-    "@trezor/connect-web": ^9.0.7
-    "@types/chai": ^4.3.4
-    "@types/chai-spies": ^1.0.3
-    "@types/ethereumjs-tx": ^1.0.1
-    "@types/hdkey": ^2.0.1
-    "@types/mocha": ^5.0.0
-    "@types/node": ^14.0.0
-    "@types/sinon": ^9.0.10
-    "@types/w3c-web-usb": ^1.0.6
-    "@typescript-eslint/eslint-plugin": ^5.43.0
-    "@typescript-eslint/parser": ^5.43.0
-    chai: ^4.1.2
-    chai-spies: ^1.0.0
-    depcheck: ^1.4.3
-    eslint: ^7.26.0
-    eslint-config-prettier: ^8.3.0
-    eslint-plugin-import: ^2.22.1
-    eslint-plugin-mocha: ^8.1.0
-    eslint-plugin-node: ^11.1.0
-    eslint-plugin-prettier: ^3.4.0
-    ethereumjs-tx: ^1.3.4
-    hdkey: 0.8.0
-    mocha: ^5.0.4
-    prettier: ^2.3.0
-    prettier-plugin-packagejson: ^2.2.12
-    rimraf: ^4.1.2
-    sinon: ^9.2.3
-    ts-node: ^10.7.0
-    typedoc: ^0.23.15
-    typescript: ~4.8.4
-  languageName: unknown
-  linkType: soft
-
 "@chainsafe/as-sha256@npm:^0.3.1":
   version: 0.3.1
   resolution: "@chainsafe/as-sha256@npm:0.3.1"
@@ -253,6 +253,13 @@ __metadata:
     minimatch: ^3.0.4
     strip-json-comments: ^3.1.1
   checksum: 03a7704150b868c318aab6a94d87a33d30dc2ec579d27374575014f06237ba1370ae11178db772f985ef680d469dc237e7b16a1c5d8edaaeb8c3733e7a95a6d3
+  languageName: node
+  linkType: hard
+
+"@eslint/js@npm:^9.11.0":
+  version: 9.39.1
+  resolution: "@eslint/js@npm:9.39.1"
+  checksum: b651930aec03a5aef97bc144627aebb05070afec5364cd3c5fd7c5dbb97f4fd82faf1b200b3be17572d5ebb7f8805211b655f463be96f2b02202ec7250868048
   languageName: node
   linkType: hard
 
@@ -677,14 +684,16 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@metamask/eslint-config-mocha@npm:^8.0.0":
-  version: 8.0.0
-  resolution: "@metamask/eslint-config-mocha@npm:8.0.0"
+"@metamask/eslint-config-mocha@npm:^15.0.0":
+  version: 15.0.0
+  resolution: "@metamask/eslint-config-mocha@npm:15.0.0"
+  dependencies:
+    "@eslint/js": ^9.11.0
   peerDependencies:
-    "@metamask/eslint-config": ^8.0.0
-    eslint: ^7.23.0
-    eslint-plugin-mocha: ^8.1.0
-  checksum: 09bd2554e958c3b43b02de2728a32185d2d87e87d01303bafd37d46e26f37dfe151d3014a29f958d849f3c2d39e6c457d5dd996104eadc959663b84c7cc9cd9e
+    "@metamask/eslint-config": ^15.0.0
+    eslint: ^9.11.0
+    eslint-plugin-mocha: ^10.5.0
+  checksum: 226e30f8b9cec4a25a420bc5dd768d87f9e8cb746a0f01e75a30aa69e05dfccd6963c08c2c88399145b3dcd8a0ff4ebed545ea256be6e45c455f0acc1185a5ba
   languageName: node
   linkType: hard
 
